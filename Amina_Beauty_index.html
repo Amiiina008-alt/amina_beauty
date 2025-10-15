@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amina Beauty</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      color: #333;
+      background-color: #fff;
+    }
+    header {
+      background-color: #fde7ea;
+      color: #3a3a3a;
+      text-align: center;
+      padding: 40px 10px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      letter-spacing: 1px;
+    }
+    header p {
+      font-size: 1.1em;
+      margin-top: 10px;
+      color: #6a3b3b;
+    }
+    nav {
+      background-color: #f5c6cb;
+      text-align: center;
+      padding: 12px;
+    }
+    nav a {
+      color: #333;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 0 18px;
+    }
+    nav a:hover {
+      color: #a05050;
+    }
+    section {
+      padding: 40px 10%;
+      text-align: center;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 25px;
+      background-color: #a05050;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background-color: #7c3f3f;
+    }
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 30px;
+    }
+    .product {
+      background-color: #fff6f7;
+      border: 1px solid #f0cfd1;
+      border-radius: 10px;
+      width: 230px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .product:hover {
+      transform: translateY(-5px);
+    }
+    .product img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    .product h3 {
+      margin: 10px 0 5px;
+    }
+    .product p {
+      margin: 0;
+      color: #555;
+    }
+    footer {
+      background-color: #f5c6cb;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+    }
+    .contact-info a {
+      color: #a05050;
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Amina Beauty</h1>
+    <p>Табиғи күтім — шынайы сұлулық</p>
+  </header>
+
+  <nav>
+    <a href="#home">Басты бет</a>
+    <a href="#catalog">Каталог</a>
+    <a href="#about">Біз туралы</a>
+    <a href="#contact">Байланыс</a>
+  </nav>
+
+  <section id="home">
+    <h2>Табиғи өнімдер жинағы</h2>
+    <p>Біз табиғи ингредиенттерден жасалған тері және шаш күтімі өнімдерін ұсынамыз. 
+       Сіздің сұлулығыңыз — біздің басты мақсатымыз.</p>
+    <a href="#catalog" class="btn">Каталогқа өту</a>
+  </section>
+
+  <section id="catalog" style="background-color:#fff6f7;">
+    <h2>Каталог</h2>
+    <div class="products">
+      <div class="product">
+        <img src="https://cdn.pixabay.com/photo/2017/09/04/18/21/cosmetics-2711266_1280.jpg" alt="Бетке арналған крем">
+        <h3>Ылғалдандырғыш крем</h3>
+        <p>Бағасы: 4500 ₸</p>
+      </div>
+      <div class="product">
+        <img src="https://cdn.pixabay.com/photo/2017/09/04/18/21/soap-2711265_1280.jpg" alt="Табиғи сабын">
+        <h3>Табиғи сабын</h3>
+        <p>Бағасы: 2500 ₸</p>
+      </div>
+      <div class="product">
+        <img src="https://cdn.pixabay.com/photo/2016/03/05/22/26/aroma-1239430_1280.jpg" alt="Дене майы">
+        <h3>Дене майы</h3>
+        <p>Бағасы: 6000 ₸</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>Біз туралы</h2>
+    <p>Amina Beauty — табиғи күтім мен таза құрамдағы өнімдерді ұсынатын қазақстандық бренд. 
+    Біз тері мен шаштың сұлулығын табиғи жолмен сақтауға көмектесеміз.</p>
+  </section>
+
+  <section id="contact" style="background-color:#fff6f7;">
+    <h2>Байланыс</h2>
+    <p>Сұрақтарыңыз немесе тапсырыстарыңыз болса, бізге хабарласыңыз:</p>
+    <div class="contact-info">
+      <p>📞 Телефон: <a href="tel:+77768249685">+7 (776) 824-9685</a></p>
+      <p>💬 WhatsApp: <a href="https://wa.me/77768249685" target="_blank">Хабарласу</a></p>
+      <p>✉️ Email: <a href="mailto:amina.beauty@example.com">amina.beauty@example.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Amina Beauty. Барлық құқықтар қорғалған.</p>
+    <p><a href="tel:+77768249685">+7 (776) 824-9685</a> | 
+       <a href="https://wa.me/77768249685" target="_blank">WhatsApp</a></p>
+  </footer>
+
+</body>
+</html>
